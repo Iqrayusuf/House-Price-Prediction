@@ -1,0 +1,9 @@
+*.pem
+*.ppk
+*.key
+.env
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
